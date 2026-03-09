@@ -1,0 +1,23 @@
+{
+	"name": "l8_nodebase",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"build": "dotenv -e .env.production node index.js",
+		"start": "dotenv -e .env.development node index.js",
+		"deploy": "dotenv -e .env.domain node index.js"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"bcrypt": "^6.0.0",
+		"dotenv": "^17.3.1"
+	},
+	"devDependencies": {
+		"dotenv-cli": "^11.0.0",
+		"nodemon": "^3.1.11"
+	}
+}
